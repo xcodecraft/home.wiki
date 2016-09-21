@@ -1,8 +1,18 @@
 XCodeCraft  是一个开源组织
 
-如何使用？
+----
 
-rigger-ng
+## 介绍
+- rigger-ng : 多环境资源管理工具
+- xcc_env  : 环境设定
+- xcc_sdks : xcc 的服务sdk
 
-xcc_env
-xcc_sdks
+## 如何使用？
+
+### 部署：
+
+- rigger-ng
+- xcc_env
+- xcc_sdks
+
+部署工具
